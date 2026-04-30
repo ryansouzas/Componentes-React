@@ -1,3 +1,4 @@
+import CarSection from "./components/CarSection"
 import Header from "./components/Header"
 
 function App() {
@@ -8,21 +9,7 @@ function App() {
 
       <main>
 
-
-        <section id="cars">
-          <h2>Venha nos visitar</h2>
-
-          <div className="card">
-            <img src="/img/carro.png" alt="Carro" />
-            <p>Lorem ipsum dolor</p>
-          </div>
-
-          <div className="card">
-            <img src="/img/carro.png" alt="Carro" />
-            <p>Lorem ipsum dolor</p>
-          </div>
-        </section>
-
+        <CarSection />
 
         <section id="testimonials">
           <h2>O que estão dizendo</h2>

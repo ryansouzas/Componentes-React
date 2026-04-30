@@ -1,0 +1,11 @@
+#ds-cars {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#ds-cars h2 {
+  margin-top: 30px;
+  color: var(--ds-color-font-secondary);
+  font-size: 20px;
+}
