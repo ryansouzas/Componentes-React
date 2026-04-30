@@ -2,9 +2,12 @@
 
 :root {
   --ds-color-bg-primary: #3c9af0;
+  --ds-color-bg-secondary: #c8c8c8;
+  --ds-color-bg-tertiary: #ffffff;
 
   --ds-color-font-primary: #ffffff;
   --ds-color-font-secondary: #5e5e5e;
+  --ds-color-font-tertiary: #3c9af0;
 
   --ds-color-border-primary: #3c9af0;
 }

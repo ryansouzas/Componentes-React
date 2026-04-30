@@ -1,4 +1,5 @@
 import CarSection from "./components/CarSection"
+import CommentarySection from "./components/CommentarySection"
 import Header from "./components/Header"
 
 function App() {
@@ -10,31 +11,7 @@ function App() {
       <main>
 
         <CarSection />
-
-        <section id="testimonials">
-          <h2>O que estão dizendo</h2>
-
-          <div className="testimonial">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-          </div>
-
-          <div className="testimonial">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-          </div>
-
-          <div className="testimonial">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-          </div>
-
-          <div className="testimonial">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-          </div>
-
-          <div className="testimonial">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-          </div>
-
-        </section>
+        <CommentarySection />
 
       </main>
 
