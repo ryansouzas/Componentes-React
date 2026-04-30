@@ -1,20 +1,9 @@
-import CarSection from "./components/CarSection"
-import CommentarySection from "./components/CommentarySection"
-import Footer from "./components/Footer"
-import Header from "./components/Header"
+import Site from "./routes/Site"
 
 function App() {
 
   return (
-    <>
-      <Header />
-      <main>
-        <CarSection />
-        <CommentarySection />
-      </main>
-      <Footer />
-    </>
-
+    <Site />
   )
 }
 
