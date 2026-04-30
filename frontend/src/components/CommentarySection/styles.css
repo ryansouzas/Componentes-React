@@ -1,4 +1,4 @@
-#ds-testimonials-section {
+#ds-commentary-section {
   background-color: var(--ds-color-bg-secondary);
   padding: 0 20px;
   display: flex;
@@ -6,7 +6,7 @@
   align-items: center;
 }
 
-#ds-testimonials-section h2 {
+#ds-commentary-section h2 {
   margin: 20px 0;
   color: var(--ds-color-font-secondary);
 }

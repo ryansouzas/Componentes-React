@@ -1,13 +1,24 @@
-.ds-footer {
+#ds-footer {
   height: 120px;
+  padding: 0 20px;
+  background-color: var(--ds-color-bg-primary);
+  color: var(--ds-color-font-primary);
+  padding-top: 40px;
+}
+
+.ds-footer-container {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  background-color: var(--ds-color-bg-primary);
-  color: var(--ds-color-font-primary);
 }
 
-.ds-footer p {
-  margin-bottom: 10px;
+@media (min-width: 1200px) {
+  .ds-footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    width: 100%;
+  }
 }
