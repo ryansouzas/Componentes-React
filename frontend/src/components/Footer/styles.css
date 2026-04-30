@@ -1,0 +1,13 @@
+.ds-footer {
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: var(--ds-color-bg-primary);
+  color: var(--ds-color-font-primary);
+}
+
+.ds-footer p {
+  margin-bottom: 10px;
+}
