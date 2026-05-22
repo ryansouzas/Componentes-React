@@ -9,7 +9,7 @@ Biblioteca de componentes reutilizáveis construída com **React** e **TypeScrip
 - [React](https://reactjs.org/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
-- [Vite](https://vitejs.dev/) *(ou Create React App)*
+- [Vite](https://vitejs.dev/)
 
 ---
 
